@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bella Vita — seasonal Italian-inspired food, made with love."><title>Contact | Bella Vita</title>
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="style.css"></head><body><header><div class="container nav">
+<a class="brand" href="index.html">bella <span>vita.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" id="navLinks">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+</nav><a class="nav-cta" href="contact.html">BOOK A TABLE</a></div></header><main><section class="page-hero"><div class="eyebrow">WE'D LOVE TO SEE YOU</div><h1>Come on in.</h1><p>Save a seat, bring your favorite people, and let us take care of the rest.</p></section>
+<section class="section"><div class="container contact-grid"><div class="contact-card"><h2>Visit Bella Vita</h2>
+<div class="detail"><span>Address</span><strong>24 Garden Street, Downtown</strong></div>
+<div class="detail"><span>Phone</span><strong>+1 (555) 123-4567</strong></div>
+<div class="detail"><span>Email</span><strong>hello@bellavita.example</strong></div>
+<a class="btn" href="https://maps.google.com/?q=Italian+restaurant" target="_blank" rel="noopener">GET DIRECTIONS</a></div>
+<div class="contact-card"><h2>Opening Hours</h2>
+<div class="detail"><span>Monday – Thursday</span><strong>11:00 AM – 10:00 PM</strong></div>
+<div class="detail"><span>Friday – Saturday</span><strong>11:00 AM – 11:00 PM</strong></div>
+<div class="detail"><span>Sunday</span><strong>12:00 PM – 9:00 PM</strong></div>
+<p class="muted">For table reservations, please call us during opening hours.</p></div></div></section></main><footer><div class="container footer-inner"><div><div class="footer-brand">bella <span>vita.</span></div><p>Good food. Good mood. Great memories.</p></div><p>© 2026 Bella Vita Restaurant. All rights reserved.</p><p>Made with ♥ and fresh ingredients.</p></div></footer><script>
+const toggle=document.getElementById('menuToggle'), nav=document.getElementById('navLinks');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+</script></body></html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bella Vita — seasonal Italian-inspired food, made with love."><title>Our Story | Bella Vita</title>
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="style.css"></head><body><header><div class="container nav">
+<a class="brand" href="index.html">bella <span>vita.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" id="navLinks">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+</nav><a class="nav-cta" href="contact.html">BOOK A TABLE</a></div></header><main><section class="page-hero"><div class="eyebrow">OUR STORY</div><h1>Food brings us together.</h1><p>A neighborhood table with a big Italian heart.</p></section>
+<section class="section"><div class="container story-grid"><img loading="lazy" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Cozy restaurant dining room"><div><div class="eyebrow">CIAO, FRIENDS!</div><h2>Simple ingredients.<br>Unforgettable moments.</h2><p>Bella Vita began with a simple idea: good food tastes even better when shared. Inspired by the warmth of Italian family tables, we celebrate fresh ingredients, generous plates, and the joy of gathering together.</p><p>Our kitchen follows the seasons, works with ingredients we believe in, and puts care into every plate. Whether it is your first visit or your fiftieth, we want you to feel right at home.</p><a class="btn" href="contact.html">COME VISIT US</a></div></div></section>
+<section class="quote"><blockquote>“La vita è bella — life is beautiful, especially around a good table.”</blockquote><small>WITH LOVE, BELLA VITA</small></section></main><footer><div class="container footer-inner"><div><div class="footer-brand">bella <span>vita.</span></div><p>Good food. Good mood. Great memories.</p></div><p>© 2026 Bella Vita Restaurant. All rights reserved.</p><p>Made with ♥ and fresh ingredients.</p></div></footer><script>
+const toggle=document.getElementById('menuToggle'), nav=document.getElementById('navLinks');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+</script></body></html>

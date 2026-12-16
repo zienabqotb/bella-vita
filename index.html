@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bella Vita — seasonal Italian-inspired food, made with love."><title>Home | Bella Vita</title>
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="style.css"></head><body><header><div class="container nav">
+<a class="brand" href="index.html">bella <span>vita.</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="links" id="navLinks">
+<a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact</a>
+</nav><a class="nav-cta" href="contact.html">BOOK A TABLE</a></div></header><main>
+<section class="hero"><div class="container hero-grid"><div><div class="eyebrow">A LITTLE TASTE OF ITALY</div>
+<h1>Made with love.<br>Served with <em>passion.</em></h1>
+<p>Welcome to Bella Vita, where fresh ingredients, beautiful flavors, and warm hospitality come together. Pull up a chair — your table is waiting.</p>
+<div class="hero-actions"><a class="btn" href="menu.html">EXPLORE OUR MENU</a><a class="plain-link" href="about.html">Our story ↗</a></div></div>
+<div class="hero-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1100&q=85" alt="Elegant restaurant table with beautifully plated food"><div class="image-note">Fresh from our kitchen, every day.</div></div></div></section>
+<section class="section specials"><div class="container"><div class="section-head"><div class="eyebrow">THE CHEF'S PICKS</div><h2>Made to make you smile</h2><p>A few guest favorites, prepared fresh and served with a little extra love.</p></div>
+<div class="cards">
+<article class="food-card"><img loading="lazy" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Fresh pasta with tomato sauce"><div class="food-info"><div class="food-title"><h3>Truffle Tagliatelle</h3><span class="price">$18</span></div><p>Fresh pasta, wild mushrooms, parmesan and truffle oil.</p></div></article>
+<article class="food-card"><img loading="lazy" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled steak dinner"><div class="food-info"><div class="food-title"><h3>Rosemary Steak</h3><span class="price">$26</span></div><p>Grilled to perfection with rosemary potatoes.</p></div></article>
+<article class="food-card"><img loading="lazy" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake dessert"><div class="food-info"><div class="food-title"><h3>Chocolate Indulgence</h3><span class="price">$9</span></div><p>Rich chocolate cake with silky vanilla cream.</p></div></article>
+</div></div></section>
+<section class="section"><div class="container split"><div class="split-image"><img loading="lazy" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Warm and welcoming restaurant interior"></div><div class="split-copy"><div class="eyebrow">MORE THAN A MEAL</div><h2>A place to slow down and savor.</h2><p>From long lunches to candlelit dinners, Bella Vita is made for the moments worth sharing. We bring seasonal ingredients, thoughtful cooking, and a welcoming atmosphere to every table.</p><a class="btn" href="about.html">GET TO KNOW US</a></div></div></section>
+<section class="quote"><blockquote>“The best memories are made around the table.”</blockquote><small>THE BELLA VITA PHILOSOPHY</small></section></main><footer><div class="container footer-inner"><div><div class="footer-brand">bella <span>vita.</span></div><p>Good food. Good mood. Great memories.</p></div><p>© 2026 Bella Vita Restaurant. All rights reserved.</p><p>Made with ♥ and fresh ingredients.</p></div></footer><script>
+const toggle=document.getElementById('menuToggle'), nav=document.getElementById('navLinks');
+toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+</script></body></html>
